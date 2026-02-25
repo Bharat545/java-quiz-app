@@ -2,8 +2,8 @@ import java.util.Scanner;
 
 public class QuestionService {
 
-    Question[] questions = new Question[5];
-    String[] selection = new String[5];
+    Question[] questions = new Question[10];
+    String[] selection = new String[10];
 
     public QuestionService() {
         questions[0] = new Question(1, "size of int", "2", "6", "4", "8", "4");

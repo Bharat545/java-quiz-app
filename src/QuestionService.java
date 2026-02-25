@@ -11,7 +11,11 @@ public class QuestionService {
         questions[2] = new Question(3, "size of char", "2", "6", "4", "8", "2");
         questions[3] = new Question(4, "size of long", "2", "6", "4", "8", "8");
         questions[4] = new Question(5, "size of boolean", "1", "2", "4", "8", "1");
-
+        questions[5] = new Question(6, "size of float", "2", "4", "6", "8", "4");
+        questions[6] = new Question(7, "Which keyword is used to inherit a class?", "implement", "inherits", "extends", "super", "extends");
+        questions[7] = new Question(8, "Which method is the entry point of Java program?", "start()", "run()", "main()", "init()", "main()");
+        questions[8] = new Question(9, "Which operator is used for comparison?", "=", "==", "!=", "+", "==");
+        questions[9] = new Question(10, "Which keyword is used to create an object?", "class", "new", "object", "create", "new");
 
     }
 
